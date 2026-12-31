@@ -4,13 +4,13 @@ A free, open-source agent that helps a shopper go from a messy brief to three re
 
 Clone it, run it on the sample inventory in a few minutes, and add your own API key when you want a more conversational model. No paid data feed is required to try the full v1 flow.
 
-**Live demo:** sample data, no keys required. The link will be added here when the public demo is published.
+**Live demo:** [https://car-buying-agent.apps.grok.bot](https://car-buying-agent.apps.grok.bot) — sample data, no keys required.
 
 Built by [Jon Lamb](https://www.autotechinsights.com) / [AutoTech Insights](https://www.autotechinsights.com). Have fun with it, fork it, copy it. We are all here to get better.
 
 ## For car buyers
 
-Use the demo. Tell the agent what you want in plain language: budget, ZIP code, new or used, and any must-haves. It will ask a few clarifying questions, recommend three vehicles, and estimate an out-the-door number from asking price, doc fee, tax, title, and published incentives.
+Use the [live demo](https://car-buying-agent.apps.grok.bot). Tell the agent what you want in plain language: budget, ZIP code, new or used, and any must-haves. It will ask a few clarifying questions, recommend three vehicles, and estimate an out-the-door number from asking price, doc fee, tax, title, and published incentives.
 
 When you pick a car, the agent drafts individual dealer emails that ask for a **written, itemized OTD**. It also prepares round-robin counters and replies for the usual stalls: a monthly payment, or a request to talk by phone. You edit, copy, and send those yourself. Nothing is emailed or texted to a store in v1.
 
